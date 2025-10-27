@@ -1,0 +1,121 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  background: radial-gradient(circle at top left, #0b0f19, #141a2b 60%, #1e2440);
+  background-size: 200% 200%;
+  animation: bgMove 10s ease-in-out infinite alternate;
+}
+
+@keyframes bgMove {
+  from { background-position: left top; }
+  to { background-position: right bottom; }
+}
+
+.custom-form {
+  width: 90%;
+  max-width: 400px;
+  padding: 2.5rem;
+  border-radius: 1.5rem;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.custom-form:hover {
+  transform: scale(1.02);
+}
+
+.custom-form h1 {
+  font-size: 2rem;
+  color: #a8b8ff;
+  text-shadow: 0 0 10px rgba(168, 184, 255, 0.6);
+  margin-bottom: 1.5rem;
+}
+
+.custom-form input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  margin: 0.8rem 0;
+  border: none;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: background 0.3s, box-shadow 0.3s;
+}
+
+.custom-form input:focus {
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 0 8px rgba(168, 184, 255, 0.5);
+}
+
+.custom-form input::placeholder {
+  color: #bbb;
+}
+
+.custom-form button {
+  width: 100%;
+  padding: 1rem;
+  border: none;
+  border-radius: 0.75rem;
+  background: linear-gradient(135deg, #6df0ff, #947bff);
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+.custom-form button:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 0 12px rgba(168, 184, 255, 0.6);
+}
+
+.custom-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error-message {
+  background: rgba(255, 0, 90, 0.15);
+  border-left: 3px solid #ff4b8a;
+  padding: 0.8rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  color: #ffc7da;
+  font-weight: 500;
+  text-align: center;
+}
+
+ /* --- Enlace al login --- */
+.login-link {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #ffffff; /* 🔹 blanco */
+}
+
+.login-link a {
+  color: #6df0ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  color: #95ffef;
+  text-decoration: underline;
+}
+
+/* --- Info API --- */
+.api-info {
+  margin-top: 1.2rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #ffffff; /* 🔹 blanco */
+}
